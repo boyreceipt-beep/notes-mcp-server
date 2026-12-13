@@ -1,0 +1,1 @@
+{"mcpServers":{"notes":{"args":["/absolute/path/to/notes_mcp_server.py","--notes-dir","/absolute/path/to/your/notes"],"command":"python3"}}}
